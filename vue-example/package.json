@@ -1,0 +1,19 @@
+{
+  "name": "vue-example",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "serve": "vue-cli-service serve",
+    "build": "vue-cli-service build",
+    "postbuild": "node -e \"const fs = require('fs'); const path = require('path'); const config = { url_host: ['h.app.coc.10086.cn'], url_path: ['/cmcc-app/index.html'], specify_hash_list: [{ path: '/cmcc-app/js/app.js' }, { path: '/cmcc-app/css/app.css' }] }; fs.writeFileSync(path.join('dist', 'config.json'), JSON.stringify(config, null, 2)); console.log('Generated config.json in dist directory');\""
+  },
+  "dependencies": {
+    "vue": "^2.6.11"
+  },
+  "devDependencies": {
+    "@vue/cli-service": "^4.5.19",
+    "@vue/cli-plugin-babel": "^4.5.19",
+    "vue-template-compiler": "^2.6.11",
+    "vue-plugin-cmcc-build": "file:../vue-plugin-cmcc-build"
+  }
+}

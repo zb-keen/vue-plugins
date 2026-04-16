@@ -1,0 +1,27 @@
+{
+  "name": "vue-plugin-cmcc-build",
+  "version": "1.0.0",
+  "description": "Vue CLI plugin for CMCC offline package build",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "vue",
+    "cli",
+    "plugin",
+    "cmcc",
+    "offline"
+  ],
+  "author": "",
+  "license": "MIT",
+  "peerDependencies": {
+    "@vue/cli-service": "^4.0.0 || ^5.0.0"
+  },
+  "engines": {
+    "node": ">=8.9"
+  },
+  "vuePlugins": {
+    "service": "index.js"
+  }
+}
